@@ -21,6 +21,14 @@ You can directly import this in pycharm using  pycharm github plugin.
 Currently this project uses a local SQL Server data base ( free  ) 
 Specifically this is how you get the project - using pycharm
 1. Close all projects
-2. This gets you to a screen  like below
-![](file://C://Users//jaydi//Downloads//VCS.png)
+2. This gets you to a screen to import from VCS
+3. Import the  project , and set up python interpreter( Settings -> Cryptodata project )
+4. Import unresolved python packages ( pandas, requests, pyodbc )
+5. Install free SQL server from MS, use windows authentication.
+If you dont want to deal with SQL server comment out the write_df() calls, and use the debugger to look at the pandas dataframe objects to see what kind of data is being caotured.
+
+
+
+
+
  
