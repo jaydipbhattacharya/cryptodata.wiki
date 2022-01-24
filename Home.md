@@ -25,7 +25,11 @@ Specifically this is how you get the project - using pycharm
 3. Import the  project , and set up python interpreter( Settings -> Cryptodata project )
 4. Import unresolved python packages ( pandas, requests, pyodbc )
 5. Install free SQL server from MS, use windows authentication.
-If you dont want to deal with SQL server comment out the write_df() calls, and use the debugger to look at the pandas dataframe objects to see what kind of data is being caotured.
+If you dont want to deal with SQL server comment out the write_df() calls, and use the debugger to look at the pandas dataframe objects to see what kind of data is being captured.
+
+This is actively under development and will get enhanced with new data on regular basis.
+
+## Description of captured data ##
 
 
 
