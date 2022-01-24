@@ -1,0 +1,19 @@
+# Basic Data for fundamental analysis on crypto currencies
+Motivation## 
+For long term crypto currency investors , it is important to focus on fundamental analysis , rather then technical analysis. There  is a huge amount data that can be used for fundamental analysis from various market data providers. However, not one of them , by itself ,  has all the desired data . This is an attempt to  consolidate important market and reference data across crypto currencies from [coingecko](https://www.coingecko.com/en/api/documentation),[coinmarketcap](https://coinmarketcap.com/api/documentation/v1/#section/Endpoint-Overview) , [coi](https://docs.coinapi.io/#md-docs). 
+
+At the minimum you will need the below basic data from fundamental analysis on crypto currencies 
+
+1. Market Capitalization -- this is picked up from the exchange that has the highest market volume. You probably want to focus on a certain range of market caps for you analysis. For example, to focus  potential good future bets -- you want to focus on something that is not too small or too large 
+
+2. Market Volume -- daily traded volume in the major exchange. Again you want to focus on a market volume that make sure the crypto assets are traded seriously
+
+Ideally you should focus on days to liquidate = Market Cap/Market Volume as a good  benchmark. 
+
+3. Major exchange -- if a crypto  currency is traded in an obscure exchange, be careful.  We  provide a trust score on the exchange( coming from coingecko) to help you with this 
+
+4. Adoption  -- Number of actively managed portfolios that have assets based on this crypto.  
+However, proof of adoption is hard to  capture numerically -- this is the  most approximate that I can find -- best is to research , once you set on a set of cryptos based on market cap/market volume/days to liquidate and exchange info
+ 
+
+ 
