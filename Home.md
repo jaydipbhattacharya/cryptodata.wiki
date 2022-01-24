@@ -15,7 +15,9 @@ Ideally you should focus on days to liquidate = Market Cap/Market Volume as a go
 
 4. Adoption  -- Number of actively managed portfolios that have assets based on this crypto.  
 However, proof of adoption is hard to  capture numerically -- this is the  most approximate that I can find -- best is to research , once you set on a set of cryptos based on market cap/market volume/days to liquidate and exchange info
- 
+
+5. Consider market dilution by taking supply metrics -- esp important for long term investors. eg if all the MAX supply were to be issued it will significantly erode the value of crypto
+
 ## Technical Stuff ##
 you can check out the project from this github location [cryptodata project](https://github.com/jaydipbhattacharya/cryptodata)
 You can directly import this in pycharm using  pycharm github plugin. 
