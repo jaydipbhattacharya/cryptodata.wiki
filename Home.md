@@ -48,6 +48,7 @@ select * from crypto_exchange --- exchange details of major exchanges , by date,
 |max_supply|MAx supply ( eg 21 million for Bit coin )|
 |name|lomg name of crypto currency|
 |price|today price in USD|
+|symbol| exchange ticker symbol of the crypto - eg BTC |
 |total_supply|circulating supply + supply that is locked and can not be used for transactions|
 |volume_24h|today;s volume in USD|
 |volume_change_24h|chnage in vol %|
