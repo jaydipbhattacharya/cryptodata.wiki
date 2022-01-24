@@ -35,40 +35,21 @@ select * from crypto_curr   -- the crypto currency data by symbol, by date , eve
 select * from crypto_exchange --- exchange details of major exchanges , by date, everyday about 300 records. This data is more or less static, except for the some BTC equiv volume 
 
 |Field name|Description|
-|---|---|
-|cob|business date|
-|---|---|
-|name|lomg name of crypto currency|
-|---|---|
-|exchange_id|exchange symbol|
-|---|---|
-|price|today price in USD|
-|---|---|
-|max_supply|MAx supply ( eg 21 million for Bit coin )|
-|---|---|
-|circulating_supply|currently circulating , currently available for transactions|
-|---|---|
-|total_supply|circulating supply + supply that is locked and can not be used for transactions|
-|---|---|
-|volume_24h|today;s volume in USD|
-|---|---|
-|volume_change_24h|chnage in vol %|
-|---|---|
-|market_cap|Market Cap in USD|
-|---|---|
-|fully_diluted_market_cap|Fully diluted marketcap ( when all MAX supply is issued )|
-|---|---|
-|coingecko_mktcap_rank|Coingecko's proprietary ranking of market cap|
-|---|---|
-|cmc_rank|Coin market cap rank|
-|---|---|
-|market_cap_dominance|market cap relative to total crypto universe|
-|---|---|
 |adoption|No of actively managed portfolios holding   assets related to this crypto|
-|---|---|
-
-
-
+|circulating_supply|currently circulating , currently available for transactions|
+|cmc_rank|Coin market cap rank|
+|cob|business date|
+|coingecko_mktcap_rank|Coingecko's proprietary ranking of market cap|
+|exchange_id|exchange symbol|
+|fully_diluted_market_cap|Fully diluted marketcap ( when all MAX supply is issued )|
+|market_cap|Market Cap in USD|
+|market_cap_dominance|market cap relative to total crypto universe|
+|max_supply|MAx supply ( eg 21 million for Bit coin )|
+|name|lomg name of crypto currency|
+|price|today price in USD|
+|total_supply|circulating supply + supply that is locked and can not be used for transactions|
+|volume_24h|today;s volume in USD|
+|volume_change_24h|chnage in vol %|
 
 
 
