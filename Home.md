@@ -34,6 +34,7 @@ currently two tables are saved
 select * from crypto_curr   -- the crypto currency data by symbol, by date , every day about 8000 records get added, one for each crypto 
 select * from crypto_exchange --- exchange details of major exchanges , by date, everyday about 300 records. This data is more or less static, except for the some BTC equiv volume 
 
+### Crypto ticker data description
 |Field name|Description|
 |---|---|
 |adoption|No of actively managed portfolios holding   assets related to this crypto|
@@ -53,5 +54,13 @@ select * from crypto_exchange --- exchange details of major exchanges , by date,
 |volume_24h|today;s volume in USD|
 |volume_change_24h|chnage in vol %|
 
-
+### Exchange details description
+|Field name|Description|
+|cob|business date|
+|exchange_data_source|data source ( eg coingecko)|
+|id|exchange id - eg BINANCE|
+|exchange_name|full name|
+|trust_score|trust scrore of exchange published by coingecko|
+|trust_score_rank|rank based on above|
+|trade_volume_24h_btc_normalized||
  
