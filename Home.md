@@ -30,6 +30,10 @@ If you dont want to deal with SQL server comment out the write_df() calls, and u
 This is actively under development and will get enhanced with new data on regular basis.
 
 ## Description of captured data ##
+currently two tables are saved 
+select * from crypto_curr   -- the crypto currency data by symbol, by date , every day about 8000 records get added, one for each crypto 
+select * from crypto_exchange --- exchange details of major exchanges , by date, everyday about 300 records. This data is more or less static, except for the some BTC equiv volume 
+
 
 
 
