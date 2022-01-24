@@ -35,6 +35,7 @@ select * from crypto_curr   -- the crypto currency data by symbol, by date , eve
 select * from crypto_exchange --- exchange details of major exchanges , by date, everyday about 300 records. This data is more or less static, except for the some BTC equiv volume 
 
 |Field name|Description|
+|---|---|
 |adoption|No of actively managed portfolios holding   assets related to this crypto|
 |circulating_supply|currently circulating , currently available for transactions|
 |cmc_rank|Coin market cap rank|
@@ -50,7 +51,6 @@ select * from crypto_exchange --- exchange details of major exchanges , by date,
 |total_supply|circulating supply + supply that is locked and can not be used for transactions|
 |volume_24h|today;s volume in USD|
 |volume_change_24h|chnage in vol %|
-
 
 
  
