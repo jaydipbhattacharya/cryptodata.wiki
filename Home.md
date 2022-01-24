@@ -56,6 +56,7 @@ select * from crypto_exchange --- exchange details of major exchanges , by date,
 
 ### Exchange details description
 |Field name|Description|
+|---|---|
 |cob|business date|
 |exchange_data_source|data source ( eg coingecko)|
 |id|exchange id - eg BINANCE|
