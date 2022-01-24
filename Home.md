@@ -1,4 +1,5 @@
 # Basic Data for fundamental analysis on crypto currencies #
+## GIT Project : https://github.com/jaydipbhattacharya/cryptodata ##
 ## Motivation ##
 For long term crypto currency investors , it is important to focus on fundamental analysis , rather then technical analysis. There  is a huge amount data that can be used for fundamental analysis from various market data providers. However, not one of them , by itself ,  has all the desired data . This is an attempt to  consolidate important market and reference data across crypto currencies from [coingecko](https://www.coingecko.com/en/api/documentation),[coinmarketcap](https://coinmarketcap.com/api/documentation/v1/#section/Endpoint-Overview) , [coin](https://docs.coinapi.io/#md-docs). 
 
