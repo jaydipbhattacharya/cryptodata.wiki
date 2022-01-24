@@ -31,6 +31,7 @@ Specifically this is how you get the project - using pycharm
 If you dont want to deal with SQL server comment out the write_df() calls, and use the debugger to look at the pandas dataframe objects to see what kind of data is being captured.
 
 This is actively under development and will get enhanced with new data on regular basis.
+**If you want to collaborate , please send access request for code check in in github**
 
 ## Description of captured data ##
 currently two tables are saved 
