@@ -31,8 +31,11 @@ Specifically this is how you get the project - using pycharm
 5. Install free SQL server from MS, use windows authentication.
 If you dont want to deal with SQL server comment out the write_df() calls, and use the debugger to look at the pandas dataframe objects to see what kind of data is being captured.
 6. get API ACCESS TOKENS and put them in c:\users\<userid.\Documents\newtokens.txt file 
-X-CMC_PRO_API_KEY=<your coin market cap API tone>
-X-CoinAPI-Key=<your coin API token>
+|TOKEN KEY|Description|
+|---|---|
+|X-CMC_PRO_API_KEY|<your coin market cap API tone>|
+|X-CoinAPI-Key|<your coin API token>|
+
 This is actively under development and will get enhanced with new data on regular basis.
 **If you want to collaborate , please send access request for code check in in github**
 
