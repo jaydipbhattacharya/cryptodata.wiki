@@ -1,15 +1,16 @@
 # Basic Data for fundamental analysis on crypto currencies #
 ## GIT Project : https://github.com/jaydipbhattacharya/cryptodata ##
 ## Motivation ##
-For long term crypto currency investors , it is important to focus on fundamental analysis , rather then technical analysis. There  is a huge amount data that can be used for fundamental analysis from various market data providers. However, not one of them , by itself ,  has all the desired data . This is an attempt to  consolidate important market and reference data across crypto currencies from [coingecko](https://www.coingecko.com/en/api/documentation),[coinmarketcap](https://coinmarketcap.com/api/documentation/v1/#section/Endpoint-Overview) , [coin](https://docs.coinapi.io/#md-docs). 
+For long term crypto currency investors , it is important to focus on fundamental analysis , rather then technical analysis. There  is a huge amount data that can be used for fundamental analysis from various market data providers. However, not one of them , by itself ,  has all the desired data . This is an attempt to  consolidate important market and reference data across crypto currencies from 
+1. [coingecko API](https://www.coingecko.com/en/api/documentation)
+2. [coinmarketcap API](https://coinmarketcap.com/api/documentation/v1/#section/Endpoint-Overview).
+3. [coin API](https://docs.coinapi.io/#md-docs). 
 
 At the minimum you will need the below basic data from fundamental analysis on crypto currencies 
 
 1. Market Capitalization -- this is picked up from the exchange that has the highest market volume. You probably want to focus on a certain range of market caps for you analysis. For example, to focus  potential good future bets -- you want to focus on something that is not too small or too large 
 
-2. Market Volume -- daily traded volume in the major exchange. Again you want to focus on a market volume that make sure the crypto assets are traded seriously
-
-Ideally you should focus on days to liquidate = Market Cap/Market Volume as a good  benchmark. 
+2. Market Volume -- daily traded volume in the major exchange. Again you want to focus on a market volume that make sure the crypto assets are traded seriously. Ideally you should focus on days to liquidate = Market Cap/Market Volume as a good  benchmark. 
 
 3. Major exchange -- if a crypto  currency is traded in an obscure exchange, be careful.  We  provide a trust score on the exchange( coming from coingecko) to help you with this 
 
@@ -29,7 +30,9 @@ Specifically this is how you get the project - using pycharm
 4. Import unresolved python packages ( pandas, requests, pyodbc )
 5. Install free SQL server from MS, use windows authentication.
 If you dont want to deal with SQL server comment out the write_df() calls, and use the debugger to look at the pandas dataframe objects to see what kind of data is being captured.
-
+6. get API ACCESS TOKENS and put them in c:\users\<userid.\Documents\newtokens.txt file 
+X-CMC_PRO_API_KEY=<your coin market cap API tone>
+X-CoinAPI-Key=<your coin API token>
 This is actively under development and will get enhanced with new data on regular basis.
 **If you want to collaborate , please send access request for code check in in github**
 
