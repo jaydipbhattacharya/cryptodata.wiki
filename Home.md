@@ -33,8 +33,8 @@ If you dont want to deal with SQL server comment out the write_df() calls, and u
 6. get API ACCESS TOKENS and put them in c:\users\<userid.\Documents\newtokens.txt file 
 |TOKEN KEY|Description|
 |---|---|
-|X-CMC_PRO_API_KEY|<your coin market cap API tone>|
-|X-CoinAPI-Key|<your coin API token>|
+|X-CMC_PRO_API_KEY|your coin market cap API tone|
+|X-CoinAPI-Key|your coin API token|
 
 This is actively under development and will get enhanced with new data on regular basis.
 **If you want to collaborate , please send access request for code check in in github**
