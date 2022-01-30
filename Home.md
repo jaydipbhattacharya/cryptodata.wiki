@@ -77,6 +77,7 @@ select * from crypto_exchange --- exchange details of major exchanges , by date,
 |trade_volume_24h_btc_normalized||
 
 ## Tables ##
+```
 USE [master]
 GO
 
@@ -106,11 +107,12 @@ CREATE TABLE [dbo].[crypto_curr](
 	[adoption] [int] NULL
 ) ON [PRIMARY]
 GO
-
+```
 |index_name	|index_description	|index_keys |
 |---|---|---|
 |crypto_curr_index	| nonclustered, ignore duplicate keys, unique located on PRIMARY|	cob, symbol|
 
+```
 USE [master]
 GO
 
@@ -131,7 +133,7 @@ CREATE TABLE [dbo].[crypto_exchange](
 	[trade_volume_24h_btc_normalized] [float] NULL
 ) ON [PRIMARY]
 GO
-
+```
 |index_name	|index_description	|index_keys|
 |---|---|---|
 |crytpo_exchange_index|	nonclustered, ignore duplicate keys, unique located on PRIMARY	|cob, id|
