@@ -65,6 +65,11 @@ select * from crypto_exchange --- exchange details of major exchanges , by date,
 |volume_24h|today;s volume in USD|
 |volume_change_24h|chnage in vol %|
 
+### Brief definitions of crypto supply  terms ###
+* max supply = number of coins already produced + number of yet to be  produced
+* total supply = number of coins already produced - number of coins destroyed ( aka burned ) 
+* circulating supply = total supply - coins in escrow ( such as locked for staking )
+
 ### Exchange details description
 |Field name|Description|
 |---|---|
