@@ -111,3 +111,27 @@ GO
 |---|---|---|
 |crypto_curr_index	| nonclustered, ignore duplicate keys, unique located on PRIMARY|	cob, symbol|
 
+USE [master]
+GO
+
+/****** Object:  Table [dbo].[crypto_exchange]    Script Date: 1/30/2022 2:59:34 PM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[crypto_exchange](
+	[cob] [date] NULL,
+	[exchange_data_source] [varchar](50) NULL,
+	[id] [varchar](50) NULL,
+	[exchange_name] [varchar](100) NULL,
+	[trust_score] [float] NULL,
+	[trust_score_rank] [int] NULL,
+	[trade_volume_24h_btc_normalized] [float] NULL
+) ON [PRIMARY]
+GO
+
+|index_name	|index_description	|index_keys|
+|---|---|---|
+|crytpo_exchange_index|	nonclustered, ignore duplicate keys, unique located on PRIMARY	|cob, id|
