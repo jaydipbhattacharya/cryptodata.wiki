@@ -18,6 +18,10 @@ At the minimum you will need the below basic data from fundamental analysis on c
 However, proof of adoption is hard to  capture numerically -- this is the  most approximate that I can find -- best is to research , once you set on a set of cryptos based on market cap/market volume/days to liquidate and exchange info
 
 5. Consider market dilution by taking supply metrics -- esp important for long term investors. eg if all the MAX supply were to be issued it will significantly erode the value of crypto
+Understand the below
+* max supply = number of coins already produced + number of yet to be  produced
+* total supply = number of coins already produced - number of coins destroyed ( aka burned ) 
+* circulating supply = total supply - coins in escrow ( such as locked for staking ), This is used to calculate market cap. This is the amount available for transactions.
 
 ## Technical Stuff ##
 you can check out the project from this github location [cryptodata project](https://github.com/jaydipbhattacharya/cryptodata)
@@ -64,11 +68,6 @@ select * from crypto_exchange --- exchange details of major exchanges , by date,
 |total_supply|circulating supply + supply that is locked and can not be used for transactions|
 |volume_24h|today;s volume in USD|
 |volume_change_24h|chnage in vol %|
-
-### Brief definitions of crypto supply  terms ###
-* max supply = number of coins already produced + number of yet to be  produced
-* total supply = number of coins already produced - number of coins destroyed ( aka burned ) 
-* circulating supply = total supply - coins in escrow ( such as locked for staking )
 
 ### Exchange details description
 |Field name|Description|
