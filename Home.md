@@ -75,4 +75,39 @@ select * from crypto_exchange --- exchange details of major exchanges , by date,
 |trust_score|trust scrore of exchange published by coingecko|
 |trust_score_rank|rank based on above|
 |trade_volume_24h_btc_normalized||
- 
+
+## Tables ##
+USE [master]
+GO
+
+/****** Object:  Table [dbo].[crypto_curr]    Script Date: 1/30/2022 2:45:25 PM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[crypto_curr](
+	[cob] [date] NULL,
+	[symbol] [varchar](30) NULL,
+	[name] [varchar](200) NULL,
+	[exchange_id] [varchar](30) NULL,
+	[price] [float] NULL,
+	[max_supply] [float] NULL,
+	[circulating_supply] [float] NULL,
+	[total_supply] [float] NULL,
+	[volume_24h] [float] NULL,
+	[volume_change_24h] [float] NULL,
+	[market_cap] [float] NULL,
+	[fully_diluted_market_cap] [float] NULL,
+	[coingecko_mktcap_rank] [float] NULL,
+	[cmc_rank] [float] NULL,
+	[market_cap_dominance] [float] NULL,
+	[adoption] [int] NULL
+) ON [PRIMARY]
+GO
+
+|index_name	|index_description	|index_keys |
+|---|---|---|
+|crypto_curr_index	| nonclustered, ignore duplicate keys, unique located on PRIMARY|	cob, symbol|
+
